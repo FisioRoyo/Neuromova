@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123c50">
+  <title>NeuroMova | Entrena cuerpo y mente</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f7f8;
+      color: #173747;
+    }
+    header {
+      background: #123c50;
+      color: white;
+      padding: 22px 20px;
+    }
+    .logo { font-size: 25px; font-weight: bold; }
+    .logo span { color: #62d6c3; }
+    .hero {
+      padding: 55px 22px;
+      text-align: center;
+      background: linear-gradient(145deg,#123c50,#176d78);
+      color: white;
+    }
+    .hero h1 {
+      font-size: 34px;
+      line-height: 1.15;
+      margin: 0 0 16px;
+    }
+    .hero p {
+      line-height: 1.6;
+      font-size: 17px;
+      color: #e2f1f1;
+    }
+    .button {
+      display: inline-block;
+      background: #62d6c3;
+      color: #123c50;
+      padding: 15px 25px;
+      border-radius: 12px;
+      font-weight: bold;
+      text-decoration: none;
+      margin-top: 15px;
+    }
+    main { padding: 28px 18px; max-width: 850px; margin: auto; }
+    h2 { font-size: 23px; }
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 21px;
+      box-shadow: 0 3px 14px #17374712;
+    }
+    .card h3 { margin-top: 0; }
+    .icon { font-size: 30px; }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #607985;
+      font-size: 13px;
+    }
+    @media(min-width:650px) {
+      .cards { grid-template-columns: repeat(3,1fr); }
+      .hero h1 { font-size: 46px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Neuro<span>Mova</span></div>
+  </header>
+
+  <section class="hero">
+    <h1>Entrena tu cuerpo.<br>Activa tu mente.</h1>
+    <p>Una nueva forma de entrenar las capacidades físicas y cognitivas de manera simultánea y adaptada a cada persona.</p>
+    <a class="button" href="#programas">Descubre NeuroMova</a>
+  </section>
+
+  <main>
+    <section>
+      <h2>Mucho más que ejercicio</h2>
+      <p>NeuroMova combina movimiento, atención, memoria y coordinación para crear experiencias de entrenamiento físico-cognitivo.</p>
+    </section>
+
+    <section id="programas">
+      <h2>Nuestros programas</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="icon">⚖️</div>
+          <h3>Equilibrio y atención</h3>
+          <p>Entrena la estabilidad mientras activas tu atención y capacidad de respuesta.</p>
+        </article>
+        <article class="card">
+          <div class="icon">🧠</div>
+          <h3>Memoria y coordinación</h3>
+          <p>Combina secuencias de movimiento con retos de memoria.</p>
+        </article>
+        <article class="card">
+          <div class="icon">💪</div>
+          <h3>Fuerza y cognición</h3>
+          <p>Integra actividad física y desafíos mentales adaptados.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    NeuroMova · Entrenamiento físico-cognitivo
+  </footer>
+</body>
+</html>
